@@ -1,25 +1,18 @@
 # Bluebottle Spatiotemporal Threat Detection System
 
-[![Origin](https://img.shields.io/badge/Origin-University%20Capstone%20%E2%80%94%20UNSW%20Sydney%20(DATA5925)-0F2942?style=flat-square)](#project-scope)
-[![Executive Summary](https://img.shields.io/badge/Read%20First-2--Page%20Executive%20PDF-D95D39?style=flat-square)](docs/report.pdf)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-0E7C7B?style=flat-square)](requirements.txt)
-[![Data Policy](https://img.shields.io/badge/Dataset-Private%20%2F%20Excluded-5C6B73?style=flat-square)](data/README.md)
+[![Origin](https://img.shields.io/badge/Origin-UNSW%20Capstone%20(DATA5925)-0F2942?style=for-the-badge)](#project-scope)
+[![2-Page Case Study](https://img.shields.io/badge/2--Page%20Case%20Study-Executive%20PDF-D95D39?style=for-the-badge)](docs/report.pdf)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](requirements.txt)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.10%2B-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](src/models_3dcnn.py)
+[![Data Policy](https://img.shields.io/badge/Dataset-Private%20%2F%20Excluded-5C6B73?style=for-the-badge)](data/README.md)
 
-**AI-driven early warning system for marine stinger (*Physalia* / bluebottle) beaching events along Australia's east coast.** Using 15 years of daily 6-channel gridded ocean/wind reanalysis fields paired with Surf Life Saving sting logs across **Gold Coast (QLD)** and **Sydney–Newcastle (NSW)**, our team benchmarked **3 spatiotemporal deep learning families** (3D CNN, ConvLSTM, and 2D CNN + Temporal Transformer) across **216 3D CNN ablation configurations** and 5–12 day lookback windows.
+### 📄 [Read the 2-Page Case Study (`docs/report.pdf`)](docs/report.pdf) &nbsp;|&nbsp; 🧪 [Open the Pipeline Walkthrough (`01_3dcnn_pipeline_walkthrough.ipynb`)](notebooks/01_3dcnn_pipeline_walkthrough.ipynb) &nbsp;|&nbsp; 🔍 [Methodology & Audit Notes](docs/reproducibility_notes.md)
 
-> **Start Here (60-Second Read-Up):**
-> - **📄 [Open / Download 2-Page Executive Summary PDF (`docs/report.pdf`)](docs/report.pdf)** — complete recruiter brief with tables & charts
-> - **📓 [Open Executed Pipeline Walkthrough (`notebooks/01_3dcnn_pipeline_walkthrough.ipynb`)](notebooks/01_3dcnn_pipeline_walkthrough.ipynb)** — pre-rendered 216-config grid, smoke test & benchmark table
-> - **🔍 [Methodology & Reproducibility Notes (`docs/reproducibility_notes.md`)](docs/reproducibility_notes.md)** — data-leakage fixes, parameter audit & roadmap
+[![2-Page Executive Summary Preview](figures/writeup_preview.png)](docs/report.pdf)
 
-<details>
-<summary><b>📄 Click to Preview the 2-Page Executive Summary Inline (No Download Needed)</b></summary>
+> **🔒 Data Privacy Notice:** Raw oceanographic grids and beach sting logs are **not public** and are strictly excluded via `.gitignore`. All published tables and charts report aggregate model-evaluation results only. See [`data/README.md`](data/README.md) for schema documentation and synthetic smoke-test instructions.
 
-| Page 1 — Overview, Dataset & Architecture Comparison | Page 2 — Ablations, Cross-Domain Proof & Roadmap |
-| :---: | :---: |
-| ![Executive Summary Page 1](figures/report_p1_preview.png) | ![Executive Summary Page 2](figures/report_p2_preview.png) |
-
-</details>
+**AI-driven early warning system for marine stinger (*Physalia* / bluebottle) beaching events along Australia's east coast.** Using 15 years of daily 6-channel gridded ocean/wind reanalysis fields paired with Surf Life Saving sting logs across **Gold Coast (QLD)** and **Sydney–Newcastle (NSW)**, this project benchmarks **3 spatiotemporal deep learning families** (3D CNN, ConvLSTM, and 2D CNN + Temporal Transformer) across **216 3D CNN ablation configurations** and 5–12 day lookback windows.
 
 ---
 
