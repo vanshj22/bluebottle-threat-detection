@@ -1,0 +1,23 @@
+family,model_variant,params,regime,region_eval,window_days,imbalance_method,metric_averaging,accuracy,precision,recall,f1,auc,source
+3D CNN,Separable3DCNN,44177,Full Year (Original),Gold Coast,12,RandomUndersampling,binary_pos_class,0.6667,0.5862,0.9444,0.7234,0.7169,Thesis Table 5.8 & 5.21
+3D CNN,C3D_Lite,56737,Full Year (Original),Gold Coast,10,SMOTE,binary_pos_class,0.6410,0.5714,0.8889,0.6957,0.6720,Thesis Table 5.9
+3D CNN,C3D_Lite,56737,Full Year (Original),Gold Coast,12,FocalLoss,binary_pos_class,0.5641,0.5161,0.8889,0.6531,0.5926,Thesis Table 5.7
+3D CNN,Simple3DCNN,15953,Full Year (Original),Gold Coast,12,FocalLoss,binary_pos_class,0.7717,0.5745,0.7500,0.6506,0.7723,Thesis Table 5.7 & Fig 5.5
+3D CNN,Simple3DCNN,15953,Full Year (Original),Sydney,12,SMOTE,binary_pos_class,0.8006,0.5567,0.6667,0.6067,,Thesis Table 5.11 & Sec 5.3.5
+3D CNN,Simple3DCNN,15953,Seasonal Extremes,Sydney,10,SMOTE,binary_pos_class,,0.4800,0.7800,0.6029,,Thesis Table 5.12 & 5.22
+3D CNN,C3D_Lite,56737,Early Season (Jan-Feb),Gold Coast,12,FocalLoss,binary_pos_class,,0.6000,0.5800,0.5915,,Thesis Table 5.13 & 5.23
+3D CNN,Best Sydney -> GC,44177,Cross-Region (Unseen),Syd -> GC,12,Best In-Region,binary_pos_class,0.7402,0.7143,0.1389,0.2326,0.6978,Thesis Table 5.14
+3D CNN,Best GC -> Sydney,44177,Cross-Region (Unseen),GC -> Syd,12,Best In-Region,binary_pos_class,0.7322,0.4000,0.3210,0.3562,0.7185,Thesis Table 5.14
+2D CNN + Temporal Transformer,CNN+Transformer,444801,Full Year (Original),Sydney,5,FocalLoss,binary_pos_class,0.7400,0.5300,0.8900,0.6600,0.8500,Thesis Table 5.1 & 5.21
+2D CNN + Temporal Transformer,CNN+Transformer,444801,Full Year (Original),Sydney,7,FocalLoss,binary_pos_class,0.8200,0.6700,0.6900,0.6800,0.8800,Thesis Table 5.1
+2D CNN + Temporal Transformer,CNN+Transformer,444801,Full Year (Original),Sydney,10,FocalLoss,binary_pos_class,0.8200,0.6900,0.6600,0.6500,0.8900,Thesis Table 5.1
+2D CNN + Temporal Transformer,CNN+Transformer,444801,Full Year (Original),Sydney,5,SMOTE,binary_pos_class,0.8200,0.6400,0.8000,0.7100,0.8600,Thesis Table 5.3
+2D CNN + Temporal Transformer,CNN+Transformer,444801,Seasonal Extremes,Gold Coast,12,FocalLoss,binary_pos_class,0.7100,0.5700,0.9100,0.7300,0.8300,Thesis Table 5.4 & 5.22
+2D CNN + Temporal Transformer,CNN+Transformer,444801,Early Season (Jan-Feb),Sydney,7,Balanced (None),binary_pos_class,0.5000,0.4400,0.9700,0.6000,0.5900,Thesis Table 5.5
+2D CNN + Temporal Transformer,CNN+Transformer,444801,Early Season (Jan-Feb),Sydney,12,Balanced (None),binary_pos_class,0.5000,0.4800,0.9300,0.6000,0.6900,Thesis Table 5.5 & 5.23
+2D CNN + Temporal Transformer,CNN+Transformer,444801,Cross-Region (Unseen),GC -> Syd,7,FocalLoss,binary_pos_class,0.7300,0.5100,0.7300,0.6000,0.7600,Thesis Table 5.1
+2D CNN + Temporal Transformer,CNN+Transformer,444801,Cross-Region (Unseen),Syd -> GC,7,FocalLoss,binary_pos_class,0.7000,0.4200,0.3300,0.3700,0.7300,Thesis Table 5.1
+ConvLSTM,Stacked ConvLSTM2D+Conv3D,147745,Full Year (Original),Sydney,7,FocalLoss,weighted_avg,0.6700,0.6500,0.6700,0.6600,0.6700,Thesis Table 5.15
+ConvLSTM,Stacked ConvLSTM2D+Conv3D,147745,Full Year (Original),GC -> Syd,7,FocalLoss,weighted_avg,0.7300,0.7000,0.7300,0.7100,0.7200,Thesis Table 5.15 & 5.21
+ConvLSTM,Stacked ConvLSTM2D+Conv3D,147745,Full Year (Original),GC -> Syd,10,FocalLoss,weighted_avg,0.7500,0.7100,0.7500,0.6900,0.7100,Thesis Table 5.15
+ConvLSTM,Stacked ConvLSTM2D+Conv3D,147745,Seasonal Extremes,GC -> Syd,10,FocalLoss,weighted_avg,0.7400,0.7200,0.7400,0.7200,0.7000,Thesis Table 5.18 & 5.22

@@ -1,0 +1,20 @@
+name: bluebottle
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10.18
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - pandas==2.3.2
+      - scipy==1.15.3
+      - scikit-learn==1.7.2
+      - imbalanced-learn>=0.12.0
+      - tensorflow==2.10.1
+      - matplotlib==3.10.6
+      - seaborn==0.13.2
+      - xarray==2025.6.1
+      - PyYAML>=6.0.1
+      - jupyter>=1.0.0
+      - ipykernel>=6.29.0

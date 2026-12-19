@@ -1,0 +1,65 @@
+# Experiment Grid Specification — 3D CNN Ablation Suite
+# Total configurations: 2 regions × 3 seasonal variants × 4 lookback windows
+#                       × 3 imbalance methods × 3 architectures = 216 runs
+
+seed: 42
+
+regions:
+  - name: GoldCoast
+    grid_shape: [15, 15]
+    valid_ocean_cells: 183
+    lon_range: [153.4000, 154.8700]
+    lat_range: [-29.2000, -27.7530]
+  - name: Sydney_Newcastle
+    grid_shape: [13, 13]
+    valid_ocean_cells: 118
+    lon_range: [151.3410, 152.5790]
+    lat_range: [-34.0150, -32.8630]
+
+channels:
+  - U_current
+  - V_current
+  - SST
+  - Salinity
+  - U_wind
+  - V_wind
+
+seasonal_variants:
+  original:
+    description: Full annual dataset (all patrolled months)
+    months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  janmar_octdec:
+    description: Seasonal extremes (Jan-Mar & Oct-Dec)
+    months: [1, 2, 3, 10, 11, 12]
+  jan_feb:
+    description: Early-season peak summer (Jan-Feb, naturally balanced)
+    months: [1, 2]
+
+lookback_windows_days: [5, 7, 10, 12]
+
+imbalance_methods:
+  - FocalLoss
+  - SMOTE
+  - RandomUndersampling
+
+architectures:
+  - Simple3DCNN
+  - Separable3DCNN
+  - C3D_Lite
+
+split:
+  strategy: chronological_full_years
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+
+training:
+  epochs: 100
+  batch_size: 16
+  learning_rate: 0.001
+  focal_alpha: 0.25
+  focal_gamma: 2.0
+  l2_reg: 0.0                # Set >0 (e.g., 0.005) to enable L2 regularization
+  use_early_stopping: false  # Set true (patience=15) to enable EarlyStopping
+  reduce_lr_patience: 7
+  min_lr: 1.0e-6

@@ -1,0 +1,4 @@
+Model,Parameters,Best Val Acc,Best Epoch,Test Acc,Test F1,Final Train Loss,Final Val Loss,Epochs Trained,Split Dates (Train / Val / Test),Sample Split
+Simple3DCNN,15953,0.8108,28,0.8125,0.6441,0.1858,0.4802,28,2010-2020 / 2020-2022 / 2022-2024,520 / 111 / 112
+C3D_Lite,56737,0.8468,5,0.7321,0.5455,0.1439,0.6183,21,2010-2020 / 2020-2022 / 2022-2024,520 / 111 / 112
+Separable3DCNN,44177,0.8468,26,0.7679,0.5806,0.1290,0.5245,26,2010-2020 / 2020-2022 / 2022-2024,520 / 111 / 112

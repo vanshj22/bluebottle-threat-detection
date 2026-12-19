@@ -1,0 +1,14 @@
+# Copy to configs/data_paths.yaml (gitignored) and point to your local dataset directory.
+# Raw and processed datasets are NOT hosted in this repository.
+
+data_root: data/raw
+
+regions:
+  GoldCoast:
+    env_npz: data/raw/GoldCoast/current_wind_20100101_20241231_GoldCoast.npz
+    stings_csv: data/raw/GoldCoast/goldcoast_stings.csv
+    processed_dir: data/processed/GoldCoast
+  Sydney_Newcastle:
+    env_npz: data/raw/Sydney_Newcastle/current_wind_20100101_20241231_Sydney.npz
+    stings_csv: data/raw/Sydney_Newcastle/Sydney_stings.csv
+    processed_dir: data/processed/Sydney_Newcastle
